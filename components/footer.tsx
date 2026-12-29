@@ -64,7 +64,7 @@ export default function Footer() {
                 <Zap className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-3xl font-bold bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-                AutoFix Pro
+                Pro Auto Care
               </h3>
             </div>
             <p className="text-gray-300 mb-6 text-lg leading-relaxed">
@@ -179,7 +179,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
           <div className="text-center md:text-left mb-4 md:mb-0">
             <p className="text-gray-400">
-              © 2024 AutoFix Pro. All rights reserved. |
+              © 2024 Pro Auto Care. All rights reserved. |
               <span className="text-red-500 font-semibold"> Licensed & Insured Professional Service</span>
             </p>
             <p className="text-gray-500 text-sm mt-1">

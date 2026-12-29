@@ -75,8 +75,8 @@ export default function Header() {
                   </div>
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-2xl font-serif font-bold bg-gradient-to-r from-primary to-red-500 bg-clip-text text-transparent">
-                    CBR
+                  <span className="whitespace-nowrap text-base sm:text-2xl font-serif font-bold bg-gradient-to-r from-primary to-red-500 bg-clip-text text-transparent">
+                    Pro Auto Care
                   </span>
                   <p className="hidden sm:block text-xs text-muted-foreground font-medium tracking-wide uppercase">
                     Car Battery Replacement
@@ -191,7 +191,7 @@ export default function Header() {
                 <button type="button" className="xl:hidden rounded-lg border border-border p-3" aria-label="Open navigation menu"><Menu className="h-5 w-5" /></button>
               </SheetTrigger>
               <SheetContent className="overflow-y-auto">
-                <SheetHeader><SheetTitle>CBR Navigation</SheetTitle><SheetDescription>Explore our services and automotive advice.</SheetDescription></SheetHeader>
+                <SheetHeader><SheetTitle>Pro Auto Care</SheetTitle><SheetDescription>Explore our services and automotive advice.</SheetDescription></SheetHeader>
                 <nav aria-label="Mobile navigation" className="flex flex-col gap-2 px-4">
                   {[["services", "Services"], ["battery-brands", "Battery Brands"], ["about", "About"], ["testimonials", "Reviews"], ["contact", "Contact"]].map(([id, label]) => (
                     <a key={id} href={isHomePage ? `#${id}` : `/#${id}`} className="rounded-lg px-4 py-3 hover:bg-primary/10" onClick={e => { setMenuOpen(false); handleSmoothScroll(e, id) }}>{label}</a>

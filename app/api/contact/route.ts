@@ -100,7 +100,7 @@ export async function POST(request: NextRequest) {
       from: config.email,
       to: email,
       replyTo: businessEmail,
-      subject: 'Service Request Confirmation - AutoFix Pro',
+      subject: 'Service Request Confirmation - Pro Auto Care',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <div style="background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); color: white; padding: 20px; border-radius: 10px 10px 0 0;">
@@ -108,7 +108,7 @@ export async function POST(request: NextRequest) {
           </div>
           <div style="background: #f5f5f5; padding: 20px; border-radius: 0 0 10px 10px;">
             <p>Dear ${fullName},</p>
-            <p>Thank you for choosing AutoFix Pro! We have received your service request and our team will contact you shortly.</p>
+            <p>Thank you for choosing Pro Auto Care! We have received your service request and our team will contact you shortly.</p>
             <div style="background: white; padding: 15px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #dc2626;">
               <p style="margin: 5px 0;"><strong>Service Requested:</strong> ${service}</p>
               <p style="margin: 5px 0;"><strong>Location:</strong> ${location}</p>
@@ -129,7 +129,7 @@ export async function POST(request: NextRequest) {
             </p>
             <p style="color: #999; font-size: 12px; margin-top: 20px;">
               Best regards,<br>
-              <strong>AutoFix Pro Team</strong>
+              <strong>Pro Auto Care Team</strong>
             </p>
           </div>
         </div>

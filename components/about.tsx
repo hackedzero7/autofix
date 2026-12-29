@@ -23,7 +23,7 @@ export default function About() {
             </span>
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl font-light leading-relaxed">
-            With over 15 years of expertise and 5000+ satisfied customers, AutoCare Pro has established itself as the leader in premium automotive maintenance and emergency services.
+            With over 15 years of expertise and 5000+ satisfied customers, Pro Auto Care has established itself as the leader in premium automotive maintenance and emergency services.
           </p>
         </div>
 

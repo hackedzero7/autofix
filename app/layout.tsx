@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import { Playfair_Display } from "next/font/google"
 import { Source_Sans_3 as Source_Sans_Pro } from "next/font/google"
 import "./globals.css"
+import AdSense from "@/components/adsense"
 
 const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
@@ -103,7 +104,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${playfairDisplay.variable} ${sourceSansPro.variable} antialiased`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <AdSense />
+        {children}
+      </body>
     </html>
   )
 }

@@ -79,7 +79,7 @@ export default function Contact() {
             <span className="text-primary font-semibold">Get In Touch</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-6">
-            Contact <span className="text-primary">AutoFix Pro</span>
+            Contact <span className="text-primary">Pro Auto Care</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Ready to get your vehicle back on the road? Contact our expert team for fast, reliable automotive services.

@@ -117,10 +117,10 @@ export default function Contact() {
                     <h4 className="font-semibold text-foreground mb-1">Email Support</h4>
                     <p className="text-muted-foreground mb-2">Get detailed quotes and information</p>
                     <a
-                      href="mailto:proautocarep@gmail.com"
+                      href="mailto:shoebmalik742@gmail.com"
                       className="text-primary font-semibold hover:text-primary/80 transition-colors"
                     >
-                      proautocarep@gmail.com
+                      shoebmalik742@gmail.com
                     </a>
                   </div>
                 </div>

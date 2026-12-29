@@ -36,7 +36,7 @@ export function ContactDetails() {
   return (
     <ul>
       <li>
-        Email: <a href="mailto:proautocarep@gmail.com">proautocarep@gmail.com</a>
+        Email: <a href="mailto:shoebmalik742@gmail.com">shoebmalik742@gmail.com</a>
       </li>
       <li>
         Phone: <a href="tel:+971567304650">+971 56 730 4650</a>

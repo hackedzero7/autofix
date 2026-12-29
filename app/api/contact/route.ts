@@ -1,6 +1,9 @@
 import nodemailer from 'nodemailer';
 import { NextRequest, NextResponse } from 'next/server';
 
+// Public business inbox; the SMTP login below is a separate sending account.
+const businessEmail = 'shoebmalik742@gmail.com';
+
 // Validate environment variables
 const getEmailConfig = () => {
   const email = 'proautocarep@gmail.com';
@@ -67,7 +70,7 @@ export async function POST(request: NextRequest) {
     // Email to business owner
     const businessMailOptions = {
       from: config.email,
-      to: config.email,
+      to: businessEmail,
       subject: `New Service Request from ${fullName}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
@@ -96,6 +99,7 @@ export async function POST(request: NextRequest) {
     const customerMailOptions = {
       from: config.email,
       to: email,
+      replyTo: businessEmail,
       subject: 'Service Request Confirmation - AutoFix Pro',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
@@ -120,7 +124,7 @@ export async function POST(request: NextRequest) {
             <p style="color: #666; font-size: 14px;">
               <strong>Contact Us:</strong><br>
               📞 Emergency Hotline: (056) 730-4650<br>
-              📧 Email: proautocarep@gmail.com<br>
+              📧 Email: ${businessEmail}<br>
               📍 Service Area: Abu Dhabi, UAE
             </p>
             <p style="color: #999; font-size: 12px; margin-top: 20px;">

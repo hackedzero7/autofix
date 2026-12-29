@@ -138,7 +138,7 @@ export default function Footer() {
               <div className="flex items-start space-x-3">
                 <Mail className="w-5 h-5 text-red-500 mt-1 flex-shrink-0" />
                 <div>
-                  <p className="text-white">proautocarep@gmail.com</p>
+                  <p className="text-white">shoebmalik742@gmail.com</p>
                   <p className="text-gray-400 text-sm">Quick Response</p>
                 </div>
               </div>

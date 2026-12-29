@@ -18,7 +18,7 @@ const localBusinessSchema = {
     "Pro Auto Care provides car battery replacement, AC repair, maintenance, and emergency roadside assistance in Abu Dhabi.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.proautocare.co",
   telephone: "+971567304650",
-  email: "proautocarep@gmail.com",
+  email: "shoebmalik742@gmail.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Abu Dhabi",

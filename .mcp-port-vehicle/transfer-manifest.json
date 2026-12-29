@@ -1,0 +1,215 @@
+{
+  "target": "C:/Users/LINKS/Desktop/vehiclebatteries/vehiclebatteriesreplacementautoacrepairs",
+  "files": [
+    {
+      "file": ".env.example",
+      "originalHash": "0b0810831aa6b7ebefa99271ed89580ac0ccace6cb23689e71c613676c1f1402",
+      "stagedHash": "71b578af4b5fdd5e370f3b2ac74affc03e6773f9c1638f08225d5583821d3392"
+    },
+    {
+      "file": "app/.well-known/oauth-authorization-server/route.ts",
+      "originalHash": null,
+      "stagedHash": "e44145e1a8070f969901e1cf5bc6792da837413007c165249777de08d5d2ba3b"
+    },
+    {
+      "file": "app/.well-known/oauth-protected-resource/mcp/route.ts",
+      "originalHash": null,
+      "stagedHash": "9840f9a274dfab78cf52188e78040303d5935ce2f97025cb12d45ebbb5708407"
+    },
+    {
+      "file": "app/.well-known/oauth-protected-resource/route.ts",
+      "originalHash": null,
+      "stagedHash": "4c7a1fd4d5eaf03db4c7cfd1891fa28fe5f2d9482cb2373704106abd22e4df4d"
+    },
+    {
+      "file": "app/api/crm/[...path]/route.ts",
+      "originalHash": "46134f2c5506109819784d2f18c3ae65e42e953376f55d64ff8221d3c188c210",
+      "stagedHash": "31e2c0c1eb777d6b3c91eef88a616c41912a24d922910725aa8dfa54bf4f571f"
+    },
+    {
+      "file": "app/api/crm/connections/route.ts",
+      "originalHash": null,
+      "stagedHash": "00b1e693217743bd19e310ad9470d690a3dd8712d4b9e36e787d07f4651f722f"
+    },
+    {
+      "file": "app/blog/[slug]/page.tsx",
+      "originalHash": "1e531c60ec6bf2f3adf227e8055b651d83beadd6a14ca41cf8e2bb526d63093c",
+      "stagedHash": "97e0dfe58be818bf8b27345a46308c9447ba6c2e7086a77ade531fed1c9149d0"
+    },
+    {
+      "file": "app/crm/connections/page.tsx",
+      "originalHash": null,
+      "stagedHash": "822c76a21462d5024180de45510eda65d0681eb84d716bd7cbf0f9ce11f078e1"
+    },
+    {
+      "file": "app/crm/login/page.tsx",
+      "originalHash": "b4501b5c04e95d724170c5682e58168844492835e008f4941766f1fc67913130",
+      "stagedHash": "fd13d6483c53c0a38ff90b718d1b326cb478f75f003d5feb978a80d024e57566"
+    },
+    {
+      "file": "app/mcp/route.ts",
+      "originalHash": null,
+      "stagedHash": "ff339ef13341561eac031b786ba8d51f3553d3f5c4fb711312eacb538a7c818f"
+    },
+    {
+      "file": "app/oauth/authorize/route.ts",
+      "originalHash": null,
+      "stagedHash": "7a4964301aa27c84aa6729f017c894bf44c498786cd00ce1c8b449c4a706f56e"
+    },
+    {
+      "file": "app/oauth/register/route.ts",
+      "originalHash": null,
+      "stagedHash": "ec2c7476ad3ad79020223690a01a6c9cb29b4e22e282c111a9baaeac41f03f4f"
+    },
+    {
+      "file": "app/oauth/revoke/route.ts",
+      "originalHash": null,
+      "stagedHash": "99f123c6573ead4d135c788b3fa2ef3b5654d9a99af67daf6869b7dd488c240a"
+    },
+    {
+      "file": "app/oauth/token/route.ts",
+      "originalHash": null,
+      "stagedHash": "248c169f6b93607e6056a7fe6c7ff166618670c7d90a73bc0eb671ef62ee6133"
+    },
+    {
+      "file": "app/sitemap.ts",
+      "originalHash": "ed6a6e0fdcf4d0270fd06c61dac901697832ab2dcb7306461e43190e69b93d29",
+      "stagedHash": "73e3cb2518928bdf67dec2ac60d8b2f30d8bd5f76cb1d0231d77c11524217328"
+    },
+    {
+      "file": "components/crm/dashboard.tsx",
+      "originalHash": "aa0b4c2c879e146093a7fec819171358ef620c74e399a0b4ee78af264cf861fb",
+      "stagedHash": "3ef9c44ac294f365405fff0cfb10f086035888f42e294f9983eb7cfbe4276b15"
+    },
+    {
+      "file": "components/crm/login-form.tsx",
+      "originalHash": "e4684de52607ec2c9fe830ee0ee7a4893de17418a8df9fd55726454b7ca4ab8c",
+      "stagedHash": "2f11af8dc89e22f282099a8b8e37f07839485cf8645aaae8fe33150fcd9df7ef"
+    },
+    {
+      "file": "components/crm/mcp-connections.tsx",
+      "originalHash": null,
+      "stagedHash": "d6d6657821c73db67ccb29157c7234dba7a83f09ef6372190a84728702d037d0"
+    },
+    {
+      "file": "components/ui/alert-dialog.tsx",
+      "originalHash": null,
+      "stagedHash": "59967c334f56dd44100e49b1fc18db428e7f15f5a28b9c2c4f9a3b7dcb4db4b7"
+    },
+    {
+      "file": "CRM-SETUP.md",
+      "originalHash": "09e6ba5cf16dc4452efb95be66dceec123ac6937b0cbeec3daaa41be8cae3ccb",
+      "stagedHash": "7420a8d86301533fafb23e093d11999c11659fc283dd6a98d4a48ca7a5254365"
+    },
+    {
+      "file": "examples/cursor-mcp.json",
+      "originalHash": null,
+      "stagedHash": "e18710df48abe66c6edf9ee958d86f1f9c6ac766115e6a85c640094d819c8e52"
+    },
+    {
+      "file": "lib/blog-types.ts",
+      "originalHash": "877648beb09297954d3f3f30d3811a6aa748f23cfc7abd16b57927e0dcf63e81",
+      "stagedHash": "cec28829ecf05fb3e99fca70de82e72676f03372b80496b0701f00fe71a66045"
+    },
+    {
+      "file": "lib/blogs.ts",
+      "originalHash": "8b5f9e7e6bda3ec0f3dbce8f09b9036c6d374282d9cc86a3ab29a09a980192d5",
+      "stagedHash": "c7766c98547e76a0b9194ce550759dad7e451dad6f2d2a93c64a9396d3487fe7"
+    },
+    {
+      "file": "lib/crm-csrf.ts",
+      "originalHash": null,
+      "stagedHash": "7896a107063ecafc971fc6689ad0929bffdd79f04f0d5d57c0f7f402349001af"
+    },
+    {
+      "file": "lib/crm-models.ts",
+      "originalHash": "67fc9fc32b4a3b7da70c22bf5a74b78075712c251757bf930301f9a168f7c07f",
+      "stagedHash": "3055780043da6f5a6d7660b887f7a59b75f725ed44a7a4576f43f0244ca8332b"
+    },
+    {
+      "file": "lib/crm-validation.ts",
+      "originalHash": "1a968c7cae4ecc86c0aa37d3e94831bd543c4fbe4da4a61aadc5f933a0780e49",
+      "stagedHash": "df8e1473ba4c614f3679565ce023cd34b87285240f32d6dd0f3f96614914d110"
+    },
+    {
+      "file": "lib/mcp-auth.ts",
+      "originalHash": null,
+      "stagedHash": "2ce74957e052318d8a1ed6445a2f2a7cdd674b8459dc1af0dffdbad30fb788ff"
+    },
+    {
+      "file": "lib/mcp-blog-tools.ts",
+      "originalHash": null,
+      "stagedHash": "2aacf54d4e8d0cab9f2007374c597a817a298a356b60c9a044e93b5b935fb570"
+    },
+    {
+      "file": "lib/mcp-http.ts",
+      "originalHash": null,
+      "stagedHash": "4403b33d6a533efdc75d546248690d8ee83334ef1a9c5a786555835282525d70"
+    },
+    {
+      "file": "lib/mcp-oauth-config.ts",
+      "originalHash": null,
+      "stagedHash": "e38cd388e18c37fb0b240bf316cf9d7060a39c81c246f343ee7fe6cf1373f3e0"
+    },
+    {
+      "file": "lib/mcp-oauth-models.ts",
+      "originalHash": null,
+      "stagedHash": "d674821dd6e7175f5cca07b93ee987d4dacb68aa227f86d6a5f7bf3f59030286"
+    },
+    {
+      "file": "lib/mcp-oauth-validation.ts",
+      "originalHash": null,
+      "stagedHash": "d96b29570a7e3faad8a2d6b3394743513071abcb7d2b68bd7c275de2aa0711da"
+    },
+    {
+      "file": "lib/mcp-oauth.ts",
+      "originalHash": null,
+      "stagedHash": "51585b048fe5978465f183929170f331463a86ed513fe98714620d641710240a"
+    },
+    {
+      "file": "MCP-SETUP.md",
+      "originalHash": null,
+      "stagedHash": "45a3ae89642045ba3500a57ec141fb26779798ac37604137454b7692e5caab38"
+    },
+    {
+      "file": "package.json",
+      "originalHash": "5d92a5e8b2e350a454844b144a8adfca97e38e86dc6ed95a992349895a565ce1",
+      "stagedHash": "982deeb937132780f60efe44edf831eee97596dc8708c5f444c1ac12fe423b3c"
+    },
+    {
+      "file": "tests/crm-http.test.mjs",
+      "originalHash": "4f4c2c3b47bf57a568125c21dc8d38ad539335b48281f108dd1f8dc11bdc602c",
+      "stagedHash": "48ef5e7c9537d9038900b2f0f94e4c1b8ff836dfe8f98131214ac0b3ce06702b"
+    },
+    {
+      "file": "tests/mcp-blog-tools.test.mjs",
+      "originalHash": null,
+      "stagedHash": "dd1f0e9899376c6dedec92536260bcbaa4a9d3f41efabb2647f9282b5a50ccfb"
+    },
+    {
+      "file": "tests/mcp-http.test.mjs",
+      "originalHash": null,
+      "stagedHash": "e315a16f70db10d6d25a2e0935005aae90a725b7d1b95b90f165ce6267b13d4c"
+    },
+    {
+      "file": "tests/mcp-oauth.test.mjs",
+      "originalHash": null,
+      "stagedHash": "2ef082bf644d815f009c516a42e42abbf6df5ed061dc8db49b99f5e59a8097cc"
+    },
+    {
+      "file": "tests/mcp-vehicle.test.mjs",
+      "originalHash": null,
+      "stagedHash": "ec5631392b03f2107835b85a5cf241c656b6ed7a81b2450bc7cd65dd7a1add82"
+    },
+    {
+      "file": "tests/register-ts-loader.mjs",
+      "originalHash": null,
+      "stagedHash": "1398a4fb439eb6f43210d4a2004e35914db9471422774eda77830bbd4c550789"
+    },
+    {
+      "file": "tsconfig.json",
+      "originalHash": "e20145eb374fad6021e951735fae2f78e7fc2f3884592f498c1f3e7fdd418bca",
+      "stagedHash": "52dda7c09eb01eb007d67c97608fe45e8aec1d3ad74d8f04ec12b4011a7cdffa"
+    }
+  ]
+}

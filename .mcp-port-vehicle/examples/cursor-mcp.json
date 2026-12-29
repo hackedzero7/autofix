@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "vehicle-batteries": {
+      "url": "https://YOUR_DOMAIN/mcp"
+    }
+  }
+}

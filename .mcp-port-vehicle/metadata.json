@@ -1,0 +1,6 @@
+{
+  "name": "vehiclebatteriesreplacementautoacrepairs",
+  "description": "Premium and reliable car battery replacement and roadside assistance services in Abu Dhabi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

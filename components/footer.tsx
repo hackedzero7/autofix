@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import {
   Phone,
   Mail,
@@ -161,6 +162,19 @@ export default function Footer() {
             </div>
           </div>
         </div>
+
+        <nav aria-label="Company and legal" className="mb-8 flex flex-wrap justify-center gap-x-6 gap-y-3 md:justify-start">
+          {[
+            ["/about", "About Us"],
+            ["/privacy-policy", "Privacy Policy"],
+            ["/cookie-policy", "Cookie Policy"],
+            ["/terms-and-conditions", "Terms and Conditions"],
+          ].map(([href, label]) => (
+            <Link key={href} href={href} className="text-gray-300 hover:text-red-500 transition-colors">
+              {label}
+            </Link>
+          ))}
+        </nav>
 
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
           <div className="text-center md:text-left mb-4 md:mb-0">

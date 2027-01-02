@@ -16,3 +16,6 @@ export type BlogPost = {
   authorType?: "Person" | "Organization"
   content: BlogSection[]
 }
+
+// Everything except the article body, which is too large to load for many posts at once.
+export type BlogSummary = Omit<BlogPost, "content">

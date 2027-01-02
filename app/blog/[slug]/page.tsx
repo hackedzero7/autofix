@@ -4,11 +4,11 @@ import { notFound } from "next/navigation"
 
 import Header from "@/components/header"
 import Footer from "@/components/footer"
-import { getPublishedBlogs, getPublishedBlogBySlug } from "@/lib/public-blogs"
+import { getPublishedBlogBySlug, getRelatedBlogs } from "@/lib/public-blogs"
 
 export const dynamic = "force-dynamic"
 
-import { articleMetadata, articleStructuredData, relatedArticles, serializeJsonLd } from "@/lib/blog-seo"
+import { articleMetadata, articleStructuredData, serializeJsonLd } from "@/lib/blog-seo"
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
@@ -25,7 +25,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
     notFound()
   }
 
-  const relatedPosts = relatedArticles(blog, await getPublishedBlogs())
+  const relatedPosts = await getRelatedBlogs(blog)
   const articleSchema = articleStructuredData(blog)
 
   return (

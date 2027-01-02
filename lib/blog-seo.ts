@@ -1,5 +1,5 @@
 import type { Metadata, MetadataRoute } from "next"
-import type { BlogPost } from "./blog-types"
+import type { BlogPost, BlogSummary } from "./blog-types"
 
 export function normalizeSiteUrl(value: string): string {
   const url = new URL(value)
@@ -12,7 +12,7 @@ export function normalizeSiteUrl(value: string): string {
 export const siteUrl = normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.proautocare.co')
 export const siteName = 'Pro Auto Care'
 export const socialImage = `${siteUrl}/black-sports-car-red-lighting.png`
-export const articleUrl = (post: BlogPost) => `${siteUrl}/blog/${post.slug}`
+export const articleUrl = (post: Pick<BlogPost, "slug">) => `${siteUrl}/blog/${post.slug}`
 
 export function articleMetadata(post: BlogPost): Metadata {
   const title = post.metaTitle || post.title
@@ -46,7 +46,7 @@ export function articleStructuredData(post: BlogPost) {
 
 export const serializeJsonLd = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c')
 
-export function relatedArticles(post: BlogPost, candidates: BlogPost[], limit = 2) {
+export function relatedArticles(post: BlogSummary, candidates: BlogSummary[], limit = 2) {
   const keywords = new Set(post.keywords.map(word => word.toLowerCase().trim()))
   return candidates.filter(candidate => candidate.slug !== post.slug && !candidate.noIndex)
     .map(candidate => ({ candidate, score:
@@ -58,7 +58,7 @@ export function relatedArticles(post: BlogPost, candidates: BlogPost[], limit = 
     .slice(0, limit).map(({ candidate }) => candidate)
 }
 
-export function blogSitemap(posts: BlogPost[]): MetadataRoute.Sitemap {
+export function blogSitemap(posts: Pick<BlogPost, "slug" | "noIndex" | "publishedAt" | "modifiedAt">[]): MetadataRoute.Sitemap {
   return [
     { url: `${siteUrl}/` }, { url: `${siteUrl}/blog` },
     ...Array.from(new Map(posts.filter(post => !post.noIndex).map(post => [post.slug, {

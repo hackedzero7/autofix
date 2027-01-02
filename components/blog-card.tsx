@@ -1,9 +1,9 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
-import type { BlogPost } from "@/lib/blog-types"
+import type { BlogSummary } from "@/lib/blog-types"
 
-export default function BlogCard({ post }: { post: BlogPost }) {
+export default function BlogCard({ post }: { post: BlogSummary }) {
   return (
     <article className="group h-full rounded-2xl border border-border/20 bg-gradient-to-br from-[#0d0d0d] via-[#111111] to-[#1a1111] p-6 shadow-[0_10px_30px_rgba(0,0,0,0.25)] transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_18px_40px_rgba(255,0,0,0.15)]">
       <div className="mb-4 flex items-center justify-between gap-3 text-sm text-muted-foreground">

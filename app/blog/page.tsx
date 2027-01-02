@@ -1,16 +1,38 @@
 import Link from "next/link"
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
 
 import Header from "@/components/header"
 import Footer from "@/components/footer"
 import BlogList from "@/components/blog-list"
-import { getPublishedBlogs } from "@/lib/public-blogs"
+import { getPublishedBlogPage } from "@/lib/public-blogs"
 
 export const dynamic = "force-dynamic"
 
 import { siteUrl } from "@/lib/blog-seo"
 
-export const metadata: Metadata = {
+type Props = { searchParams: Promise<{ page?: string | string[] }> }
+
+async function readPage(searchParams: Props["searchParams"]) {
+  const { page = "1" } = await searchParams
+  if (typeof page !== "string" || !/^[1-9]\d{0,5}$/.test(page)) notFound()
+  return Number(page)
+}
+
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const page = await readPage(searchParams)
+  if (page > (await getPublishedBlogPage(page)).pageCount) notFound()
+  if (page === 1) return metadata
+  const url = `${siteUrl}/blog?page=${page}`
+  return {
+    ...metadata,
+    title: `Auto Service Advice Blog - Page ${page}`,
+    alternates: { canonical: url },
+    openGraph: { ...metadata.openGraph, url },
+  }
+}
+
+const metadata: Metadata = {
   title: "Auto Service Advice Blog",
   description:
     "Read practical car battery, AC repair, and maintenance advice for drivers in Abu Dhabi and the UAE from Pro Auto Care.",
@@ -45,8 +67,10 @@ export const metadata: Metadata = {
   },
 }
 
-export default async function BlogPage() {
-  const blogs = await getPublishedBlogs()
+export default async function BlogPage({ searchParams }: Props) {
+  const page = await readPage(searchParams)
+  const { posts, total, pageCount } = await getPublishedBlogPage(page)
+  if (page > pageCount) notFound()
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
@@ -67,7 +91,7 @@ export default async function BlogPage() {
 
           <div className="mb-10 flex items-center justify-between border-b border-border/20 pb-4">
             <p className="text-sm uppercase tracking-[0.12em] text-muted-foreground">
-              Total Articles: <span className="font-bold text-white">{blogs.length}</span>
+              Total Articles: <span className="font-bold text-white">{total}</span>
             </p>
             <Link href="/" className="text-sm font-semibold text-primary hover:text-red-400">
               Return home
@@ -75,7 +99,7 @@ export default async function BlogPage() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
-            {blogs.length ? <BlogList posts={blogs} /> : <p className="col-span-full rounded-2xl border border-white/15 bg-zinc-900 p-8 text-zinc-300">No articles published yet. Check back soon for automotive advice.</p>}
+            {posts.length ? <BlogList posts={posts} page={page} pageCount={pageCount} /> : <p className="col-span-full rounded-2xl border border-white/15 bg-zinc-900 p-8 text-zinc-300">No articles published yet. Check back soon for automotive advice.</p>}
           </div>
         </section>
       </main>
